@@ -1,0 +1,65 @@
+/* style/main-style.css */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* --- ESTADO INICIAL (INTRO) --- */
+body {
+  height: 100vh;
+  overflow: hidden; /* Trava a rolagem */
+  background: #000;
+  
+  /* Centraliza a intro perfeitamente no meio da tela */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  font-family: 'Poppins', sans-serif;
+}
+
+/* --- ESTADO DESBLOQUEADO (SITE) --- */
+/* Essa classe é adicionada pelo JS quando clica em "Continuar" */
+body.site-unlocked {
+  /* O !important garante que essas regras vençam as regras originais do body */
+  display: block !important;       /* Remove o Flexbox que centraliza */
+  height: auto !important;         /* Permite que o site cresça infinitamente */
+  min-height: 100vh;               /* Garante altura mínima */
+  overflow-y: auto !important;     /* Libera a barra de rolagem */
+  overflow-x: hidden;              /* Evita rolagem lateral */
+  justify-content: flex-start;     /* Garante alinhamento ao topo */
+  align-items: stretch;
+}
+
+/* Bolas de Fundo */
+.blur-circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.5;
+  z-index: -1;
+  animation: float 22s ease-in-out infinite alternate;
+  /* Garante que as bolas fiquem fixas no fundo enquanto rola */
+  position: fixed; 
+}
+
+/* Posições das bolas */
+.circle1 { width: 45vw; height: 45vw; background: #7c3aed; top: 5%; left: 5%; }
+.circle2 { width: 50vw; height: 50vw; background: #a855f7; top: 45%; left: 45%; animation-delay: -6s; }
+.circle3 { width: 35vw; height: 35vw; background: #c026d3; top: 65%; left: 15%; animation-delay: -12s; }
+.circle4 { width: 30vw; height: 30vw; background: #7c3aed; top: 75%; left: 65%; animation-delay: -3s; }
+.circle5 { width: 25vw; height: 25vw; background: #a855f7; top: 15%; left: 70%; animation-delay: -9s; }
+
+@keyframes float {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -40px) scale(1.05); }
+  100% { transform: translate(0, 0) scale(1); }
+}
