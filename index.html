@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Legado de Brendan Eich</title>
+  
+  <link rel="stylesheet" href="style/main-style.css">
+  <link rel="stylesheet" href="style/welcome_style.css">
+  <link rel="stylesheet" href="style/site_content.css">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+ 
+  <div class="blur-circle circle1"></div>
+  <div class="blur-circle circle2"></div>
+  <div class="blur-circle circle3"></div>
+  <div class="blur-circle circle4"></div>
+  <div class="blur-circle circle5"></div>
+  <div class="blur-circle circle6"></div>
+
+  
+  <div class="content-wrapper" id="intro-wrapper">
+    <div id="texto_digitado" class="text-content active">
+      Boas vindas à <br>
+      <span class="emphasis-solid-white">Mostra de Arte & Cultura</span><br>
+      do 2°EMCB<span class="ponto">.</span>
+    </div>
+    <div id="intro" class="text-content initial-hidden">
+      Nessa estação,<br>
+      você conhecerá a <span>interatividade</span><br>
+      em sites com JavaScript.
+    </div>
+    <div id="step-name" class="text-content initial-hidden">
+        <p class="instruction-text">Para começar, digite seu nome:</p>
+        <div class="input-inline-wrapper">
+            <input type="text" id="user-name" autocomplete="off" placeholder="Seu nome...">
+            <button id="btn-confirm-name" class="inline-arrow-btn">➜</button>
+        </div>
+    </div>
+    <div id="step-curiosity" class="text-content initial-hidden">
+        <div id="curiosity-text-container"></div>
+        <div class="button-container-compact">
+            <button id="btn-explore" class="robust-button">Continuar explorando</button>
+        </div>
+    </div>
+  </div>
+
+  
+  <main id="main-site-container" style="display: none; opacity: 0;">
+      
+      
+      <section class="hero-section reveal-on-scroll">
+          <div class="hero-content">
+              <span class="overline">O Pai da Web Dinâmica</span>
+              <h1 class="hero-title">
+                  Brendan <br>
+                  <span class="text-highlight">Eich</span><span class="ponto">.</span>
+              </h1>
+              <p class="hero-subtitle">
+                  Olá, <span class="dynamic-name user-highlight">Visitante</span>. Você está prestes a conhecer a história do homem que transformou a web de uma biblioteca de documentos estáticos na plataforma de aplicativos mais poderosa do mundo.
+              </p>
+          </div>
+          <div class="hero-visual">
+              <img src="img/brendanEich.png" alt="Código Matrix" class="hero-image">
+          </div>
+      </section>
+
+   
+      <section class="cta-section reveal-on-scroll">
+          <div class="cta-box">
+              <h2>O Mito dos 10 Dias de Maio</h2>
+              <p style="max-width: 800px; margin: 0 auto 30px auto; color: #d8b4fe;">
+                  Em 1995, sob pressão da guerra dos navegadores, Eich foi contratado pela Netscape para criar uma linguagem de script. Ele não apenas criou uma linguagem; ele definiu o futuro da computação em apenas <strong>10 dias ininterruptos</strong> de programação.
+              </p>
+         
+              <button class="primary-btn glow-effect open-modal-btn" data-topic="origem">
+                  Ler a História Completa
+              </button>
+          </div>
+      </section>
+
+  
+      <section class="content-grid section-padding reveal-on-scroll">
+          <div class="section-header center-text" style="grid-column: 1 / -1;">
+              <h2 class="section-title">A Trindade da Carreira</h2>
+              <p class="section-description">Três gigantes da tecnologia fundados ou liderados por Eich.</p>
+          </div>
+
+          <div class="info-card reveal-on-scroll">
+              <div class="icon-box">🌐</div>
+              <h3>Netscape</h3>
+              <p>Onde tudo começou. A criação do <strong>Mocha</strong> (depois JavaScript) para o Navigator 2.0 mudou a internet para sempre.</p>
+              <button class="card-link open-modal-btn" data-topic="netscape">Ver Detalhes</button>
+          </div>
+
+          <div class="info-card reveal-on-scroll" style="transition-delay: 0.2s;">
+              <div class="icon-box">🦊</div>
+              <h3>Mozilla</h3>
+              <p>Como cofundador e CTO, Eich supervisionou a criação do <strong>Firefox</strong> e do motor SpiderMonkey, salvando a web do monopólio.</p>
+              <button class="card-link open-modal-btn" data-topic="mozilla">Ver Detalhes</button>
+          </div>
+
+          <div class="info-card reveal-on-scroll" style="transition-delay: 0.4s;">
+              <div class="icon-box">🦁</div>
+              <h3>Brave Software</h3>
+              <p>Sua missão atual: reparar a internet com um navegador focado em <strong>privacidade</strong> e uma nova economia de anúncios.</p>
+              <button class="card-link open-modal-btn" data-topic="brave">Ver Detalhes</button>
+          </div>
+      </section>
+
+     
+      <section class="timeline-section section-padding reveal-on-scroll">
+          <div class="section-header center-text">
+              <h2 class="section-title">Linha do Tempo Histórica</h2>
+              <p class="section-description">Os marcos que definiram a carreira de Eich.</p>
+          </div>
+
+          <div class="timeline-container">
+              <div class="timeline-item left reveal-on-scroll">
+                  <div class="timeline-content">
+                      <div class="date">1961</div>
+                      <h3>O Início</h3>
+                      <p>Nasce em Pittsburgh. Mais tarde, forma-se em Matemática e Ciência da Computação.</p>
+                  </div>
+              </div>
+              <div class="timeline-item right reveal-on-scroll">
+                  <div class="timeline-content">
+                      <div class="date">1995</div>
+                      <h3>O Nascimento do JS</h3>
+                      <p>Eich junta-se à Netscape e cria o protótipo do JavaScript em maio.</p>
+                  </div>
+              </div>
+              <div class="timeline-item left reveal-on-scroll">
+                  <div class="timeline-content">
+                      <div class="date">1998</div>
+                      <h3>Fundação da Mozilla</h3>
+                      <p>Ajuda a fundar a mozilla.org para gerenciar o código aberto do Netscape.</p>
+                  </div>
+              </div>
+              <div class="timeline-item right reveal-on-scroll">
+                  <div class="timeline-content">
+                      <div class="date">2015</div>
+                      <h3>CEO da Brave</h3>
+                      <p>Lança o navegador Brave, introduzindo o Basic Attention Token (BAT).</p>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+
+      <section class="content-grid section-padding reveal-on-scroll">
+          <div class="section-header center-text" style="grid-column: 1 / -1;">
+              <h2 class="section-title">O Legado Técnico</h2>
+              <p class="section-description">Como a criação de Eich evoluiu para dominar o mundo.</p>
+          </div>
+
+          <div class="info-card reveal-on-scroll">
+              <div class="icon-box">⚡</div>
+              <h3>V8 Engine</h3>
+              <p>Motores modernos como o V8 (Google) tornaram o JS tão rápido que ele compete com softwares nativos.</p>
+              <button class="card-link open-modal-btn" data-topic="v8">Explicar</button>
+          </div>
+
+          <div class="info-card reveal-on-scroll" style="transition-delay: 0.2s;">
+              <div class="icon-box">📦</div>
+              <h3>Node.js</h3>
+              <p>O JavaScript saiu do navegador e foi para o servidor. Hoje, grandes empresas rodam em JS.</p>
+              <button class="card-link open-modal-btn" data-topic="node">Explicar</button>
+          </div>
+
+          <div class="info-card reveal-on-scroll" style="transition-delay: 0.4s;">
+              <div class="icon-box">📱</div>
+              <h3>WebAssembly</h3>
+              <p>O futuro da web. Eich apoia fortemente o WASM, permitindo rodar jogos e apps pesados no navegador.</p>
+              <button class="card-link open-modal-btn" data-topic="wasm">Explicar</button>
+          </div>
+      </section>
+
+      
+      <section class="projects-3d-section section-padding reveal-on-scroll">
+          <div class="section-header center-text">
+              <h2 class="section-title">O Poder Visual</h2>
+              <p class="section-description">Experiências imersivas criadas com a linguagem de Eich.</p>
+          </div>
+
+          <div class="projects-3d-grid">
+              <div class="project-card-3d reveal-on-scroll">
+                  <div class="card-3d-inner">
+                      <div class="card-3d-front">
+                          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=2070&auto=format&fit=crop" alt="3D" class="card-3d-img">
+                          <div class="card-3d-content">
+                              <h3>WebGL & 3D</h3>
+                              <p>Jogos inteiros rodando no browser.</p>
+                          </div>
+                      </div>
+                      <div class="card-3d-shine"></div>
+                  </div>
+              </div>
+              <div class="project-card-3d reveal-on-scroll" style="transition-delay: 0.2s;">
+                  <div class="card-3d-inner">
+                      <div class="card-3d-front">
+                          <img src="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?q=80&w=2070&auto=format&fit=crop" alt="AI" class="card-3d-img">
+                          <div class="card-3d-content">
+                              <h3>Inteligência Artificial</h3>
+                              <p>TensorFlow.js e Machine Learning na web.</p>
+                          </div>
+                      </div>
+                      <div class="card-3d-shine"></div>
+                  </div>
+              </div>
+              <div class="project-card-3d reveal-on-scroll" style="transition-delay: 0.4s;">
+                  <div class="card-3d-inner">
+                      <div class="card-3d-front">
+                          <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=2070&auto=format&fit=crop" alt="Generative" class="card-3d-img">
+                          <div class="card-3d-content">
+                              <h3>Arte Generativa</h3>
+                              <p>Algoritmos criando arte visual complexa.</p>
+                          </div>
+                      </div>
+                      <div class="card-3d-shine"></div>
+                  </div>
+              </div>
+          </div>
+      </section>
+
+     
+      <section class="highlight-section section-padding reveal-on-scroll">
+          <div class="highlight-box">
+              <blockquote class="highlight-quote">
+                  "Sempre aposte no JavaScript."
+              </blockquote>
+              <p class="quote-author">— Brendan Eich</p>
+              <p style="color: #a1a1aa; margin-top: 20px; font-size: 14px;">
+                  <span class="dynamic-name"></span>, você está pronto para escrever o próximo capítulo dessa história?
+              </p>
+          </div>
+      </section>
+
+      <footer class="site-footer reveal-on-scroll">
+          <p class="footer-logo">2°EMCB<span class="ponto">.</span></p>
+          <p>Desenvolvido para a Mostra de Arte & Cultura</p>
+          <p class="footer-note">Homenagem a Brendan Eich.</p>
+      </footer>
+
+  </main>
+
+  
+  <div id="info-modal" class="modal-overlay">
+      <div class="modal-box">
+          <button id="close-modal" class="close-btn">&times;</button>
+          <div class="modal-header">
+              <div class="modal-icon" id="modal-icon">✨</div>
+              <h2 id="modal-title">Título</h2>
+          </div>
+          <div class="modal-body" id="modal-content"></div>
+      </div>
+  </div>
+
+  <script src="javascript/welcome.js"></script>
+</body>
+</html>
